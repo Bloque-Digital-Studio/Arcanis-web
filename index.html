@@ -536,7 +536,7 @@
     <div class="scroll-hint"><span>Explorar</span><svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg></div>
 </section>
 
-<!-- CUENTA REGRESIVA GLOBAL: 11 diciembre 2026, 00:00 Ciudad de México -->
+<!-- CUENTA REGRESIVA GLOBAL: 11 diciembre 2026, 16:00 Ciudad de México -->
 <section class="launch-countdown" id="lanzamiento" aria-labelledby="launch-title">
     <div class="launch-countdown__inner">
         <p class="launch-countdown__eyebrow">El comienzo de una nueva historia</p>
@@ -548,7 +548,7 @@
             <div class="launch-countdown__unit"><span class="launch-countdown__number" id="launch-minutes">--</span><span class="launch-countdown__label">Minutos</span></div>
             <div class="launch-countdown__unit"><span class="launch-countdown__number" id="launch-seconds">--</span><span class="launch-countdown__label">Segundos</span></div>
         </div>
-        <p class="launch-countdown__local">Apertura en tu horario: <time id="launch-local-date" datetime="2026-12-11T00:00:00-06:00">11 de diciembre de 2026, 00:00 (Ciudad de México, UTC−6)</time></p>
+        <p class="launch-countdown__local">Apertura en tu horario: <time id="launch-local-date" datetime="2026-12-11T16:00:00-06:00">11 de diciembre de 2026, 16:00 (Ciudad de México, UTC−6)</time></p>
         <p class="launch-countdown__status" id="launch-status" role="status">Un mismo lanzamiento para todo el mundo.</p>
         <noscript><p class="launch-countdown__intro">Activa JavaScript para ver la cuenta regresiva y la fecha en tu horario local.</p></noscript>
     </div>
@@ -760,7 +760,7 @@
                     <span class="guide-card-link">Votar ahora →</span>
                 </div>
             </a>
-            <a href="https://www.40servidoresmc.es/arcanis/votar" target="_blank" class="guide-card reveal reveal-delay-4">
+            <a href="https://www.40servidoresmc.es/arcanis-611a9d/votar" target="_blank" class="guide-card reveal reveal-delay-4">
                 <div class="guide-card-icon">🗳️</div>
                 <div class="guide-card-body">
                     <h3>40ServidoresMC</h3>
@@ -1080,10 +1080,9 @@ function copyIP(){
 </script>
 
 <script id="launch-countdown-script">
-/* Un instante global: medianoche de Ciudad de México = 06:00 UTC.
-   No construir la fecha con la medianoche local de cada visitante. */
+/* Un instante global: 16:00 de Ciudad de Mexico = 22:00 UTC. No usar la zona del visitante para fijar el instante. */
 (function () {
-    const launchDate = new Date('2026-12-11T00:00:00-06:00');
+    const launchDate = new Date('2026-12-11T16:00:00-06:00');
     const target = launchDate.getTime();
     const fields = ['days', 'hours', 'minutes', 'seconds'].map(unit => document.getElementById('launch-' + unit));
     const status = document.getElementById('launch-status');
