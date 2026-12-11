@@ -95,32 +95,28 @@
     <div class="guide-hero-content">
         <p class="guide-eyebrow">Guía del Servidor</p>
         <h1>🗺️ Cómo Conectarte</h1>
-        <p>Todo lo que necesitas para unirte a Arcanis por primera vez, tanto en Java como en Bedrock Edition.</p>
+        <p>Todo lo que necesitas para unirte a Arcanis por primera vez desde Minecraft Java Edition.</p>
     </div>
 </div>
 
 <div class="guide-body">
     <a href="index.html#guias" class="back-btn">← Volver a Guías</a>
 
-    <!-- SELECTOR PLATAFORMA -->
-    <div class="platform-tabs">
-        <button class="ptab active" onclick="setPlatform('java', this)" aria-pressed="true">☕ Java Edition</button>
-        <button class="ptab" onclick="setPlatform('bedrock', this)" aria-pressed="false">🪨 Bedrock Edition</button>
-    </div>
+    <p class="warning-box">En el lanzamiento, Arcanis está disponible solo en Minecraft Java Edition.</p>
 
     <div class="steps">
         <div class="step">
             <div class="step-num">01</div>
             <div class="step-body">
                 <div class="step-title">Abre Minecraft</div>
-                <p>Asegúrate de tener Minecraft instalado en tu dispositivo. Arcanis es compatible con versiones <strong>1.8 hasta 26.1.2</strong>, tanto Java Edition como Bedrock Edition.</p>
+                <p>Asegúrate de tener Minecraft instalado en tu dispositivo. Arcanis es compatible con versiones <strong>1.16 hasta 26.3</strong> en Minecraft Java Edition.</p>
             </div>
         </div>
         <div class="step">
             <div class="step-num">02</div>
             <div class="step-body">
                 <div class="step-title">Ve a Multijugador</div>
-                <p>En el menú principal de Minecraft, selecciona <strong>Multijugador</strong> (Java) o <strong>Juego en Red</strong> (Bedrock) y luego haz clic en <strong>Agregar Servidor</strong>.</p>
+                <p>En el menú principal de Minecraft, selecciona <strong>Multijugador</strong> y luego haz clic en <strong>Agregar Servidor</strong>.</p>
             </div>
         </div>
         <div class="step">
@@ -130,9 +126,7 @@
                 <p>Escribe el nombre que quieras darle y los datos de conexión:</p>
                 <div class="info-box">
                     <span class="info-label">IP</span>
-                    <span class="code">arcanisserver.com</span>
-                    <span class="info-label" style="margin-left:12px;">Puerto</span>
-                    <span class="code">24598</span>
+                    <span class="code">mc.arcanisserver.com</span>
                 </div>
             </div>
         </div>
@@ -151,7 +145,7 @@
             <div class="step-num">05</div>
             <div class="step-body">
                 <div class="step-title">¿Tienes problemas para conectarte?</div>
-                <p>Si no puedes conectarte, verifica que tu versión de Minecraft sea compatible (1.8 – 26.1.2) y que el servidor esté en línea. Si el problema persiste, abre un ticket en nuestro Discord.</p>
+                <p>Si no puedes conectarte, verifica que tu versión de Minecraft sea compatible (1.16 – 26.3) y que el servidor esté en línea. Si el problema persiste, abre un ticket en nuestro Discord.</p>
                 <a class="discord-support" href="https://discord.gg/GycJsW5w7H" target="_blank" rel="noopener noreferrer">
                     <span class="discord-support-icon" aria-hidden="true">💬</span>
                     <span class="discord-support-copy"><span class="discord-support-label">Soporte de Arcanis</span><strong>Abrir un ticket en Discord</strong><span>Cuéntanos qué ocurre y te ayudamos a conectar.</span></span>
@@ -185,11 +179,6 @@
     window.addEventListener('resize',resize); init(); draw();
 })();
 
-function setPlatform(p, btn) {
-    document.querySelectorAll('.ptab').forEach(b=>{ b.classList.remove('active'); b.setAttribute('aria-pressed', 'false'); });
-    btn.classList.add('active');
-    btn.setAttribute('aria-pressed', 'true');
-}
 </script>
 </body>
 </html>
